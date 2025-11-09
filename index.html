@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Simple Proxy Launcher</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; }
+input { padding: 8px; width: 300px; }
+button { padding: 8px 12px; }
+</style>
+</head>
+<body>
+<h2>Enter a URL to open through your Worker</h2>
+<input id="urlInput" placeholder="https://2nd-no.com">
+<button onclick="go()">Open</button>
+
+<script>
+function go(){
+  const url = encodeURIComponent(document.getElementById('urlInput').value);
+  window.location = '?url=' + url;
+}
+</script>
+</body>
+</html>
